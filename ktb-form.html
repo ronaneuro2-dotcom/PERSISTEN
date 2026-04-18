@@ -1,23 +1,28 @@
-<form>
-    <label for="name">Name:</label>
-    <input type="text" id="name" name="name">
-
-    <label for="email">Email:</label>
-    <input type="email" id="email" name="email">
-
-    <label for="bentuk">Bentuk KTB (Select multiple):</label>
-    <select id="bentuk" name="bentuk" multiple>
-        <option value="bentuk1">Bentuk 1</option>
-        <option value="bentuk2">Bentuk 2</option>
-        <option value="bentuk3">Bentuk 3</option>
-    </select>
-
-    <label for="anggota">Anggota:</label>
-    <select id="anggota" name="anggota">
-        <option value="anggota1">Anggota 1</option>
-        <option value="anggota2">Anggota 2</option>
-        <option value="anggota3">Anggota 3</option>
-    </select>
-
-    <input type="submit" value="Submit">
-</form>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KTB Form</title>
+</head>
+<body>
+    <h1>KTB Form</h1>
+    <form action="/submit" method="post">
+        <div>
+            <label>Bentuk KTB:</label><br>
+            <input type="checkbox" name="bentuk_ktb" value="Penyembahan"> Penyembahan<br>
+            <input type="checkbox" name="bentuk_ktb" value="Persekutuan"> Persekutuan<br>
+            <input type="checkbox" name="bentuk_ktb" value="Pendalaman Alkitab"> Pendalaman Alkitab<br>
+            <input type="checkbox" name="bentuk_ktb" value="Pengutusan"> Pengutusan<br>
+        </div>
+        <div>
+            <label for="anggota">Anggota:</label><br>
+            <input type="text" name="anggota" placeholder="Nama Anggota"><br>
+            <input type="text" name="email_anggota" placeholder="Email Anggota"><br>
+            <!-- Profil Rohani field removed -->
+        </div>
+        <div>
+            <button type="submit">Next</button>
+        </div>
+    </form>
+</body>
+</html>
